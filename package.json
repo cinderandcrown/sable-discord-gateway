@@ -1,0 +1,12 @@
+{
+  "name": "sable-discord-gateway",
+  "version": "1.0.0",
+  "description": "Sable + Fox Discord Gateway Bot — forwards messages to Base44",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
